@@ -14,5 +14,9 @@ Welcome to the hotpot0 wiki!
 * [Product Backlog - User Stories](https://github.com/orgs/CMPUT301F25hotpot0/projects/2)
 * [User Interface Mockups and Storyboard Sequences]()
 * [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Part-2:-CRC-Cards)
-* [Work Distribution]()
+
+# Work Distribution
+[Work Distribution](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Work-Distribution)
+
+# Meetings
 * [Meeting Minutes](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Meetings)
