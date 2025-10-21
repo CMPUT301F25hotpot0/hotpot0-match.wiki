@@ -19,4 +19,4 @@ Welcome to the hotpot0 wiki!
 [Work Distribution](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Work-Distribution)
 
 # Meetings
-* [Meeting Minutes](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Meetings)
+[Meeting Minutes](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Meetings)
