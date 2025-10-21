@@ -257,7 +257,6 @@
 ||EventSampledActivity|
 ||OrganizerEventActivity|
 ||AdminEventActivity|
-||NotificationsActivity|
 
 ### CreateEventHandler
 | Responsibility| Collaborator|
