@@ -13,7 +13,7 @@ Welcome to the hotpot0 wiki!
 # Project Part 2
 * [Product Backlog - User Stories](https://github.com/orgs/CMPUT301F25hotpot0/projects/2)
 * [User Interface Mockups and Storyboard Sequences]()
-* [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301F25hotpot0/hotpot0/wiki/Part-2:-CRC-Cards)
+* [Object-Oriented Analysis - CRC Cards](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Part-2:-CRC-Cards)
 
 # Meetings
 
