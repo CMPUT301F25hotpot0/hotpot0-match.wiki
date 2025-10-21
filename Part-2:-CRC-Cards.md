@@ -22,11 +22,6 @@
 |Stores participant status to the event|Event|
 |Tracks the notifications tied to this event-user link|NotificationsDB|
 
-### QRScanner
-| Responsibility| Collaborator|
-|------------|----------|
-|Scans the QR code and redirects to event page|QREventLinker|
-
 ### QRGenerator
 | Responsibility| Collaborator|
 |------------|----------|
@@ -173,7 +168,7 @@
 ### AdminHomeActivity
 | Responsibility| Collaborator|
 |------------|----------|
-|Shows statistics of app users and events|ProfileDB|
+|Shows statistics of app users, events, and pictures|ProfileDB|
 ||EventDB|
 ||PicturesDB|
 
@@ -232,6 +227,11 @@
 | Responsibility| Collaborator|
 |------------|----------|
 |Modifies user details if changed| UserProfile|
+
+### QRScanner
+| Responsibility| Collaborator|
+|------------|----------|
+|Scans the QR code and redirects to event page|QREventLinker|
 
 ### QREventLinker
 | Responsibility| Collaborator|
