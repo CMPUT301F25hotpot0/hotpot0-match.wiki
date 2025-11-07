@@ -17,7 +17,9 @@ Welcome to the hotpot0 wiki!
 
 # Project Part 3
 * [Product Backlog - User Stories](https://github.com/orgs/CMPUT301F25hotpot0/projects/2)
-* [Object-Oriented Design - UML Diagram]()
+* [Object-Oriented Design - UML Diagram](
+<img width="2631" height="2360" alt="UML" src="https://github.com/user-attachments/assets/9e9b40bd-1f5e-4253-ba9a-8086b45c3573" />
+)
 
 # Work Distribution
 * [Work Distribution](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Work-Distribution)
