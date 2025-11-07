@@ -24,4 +24,5 @@ Welcome to the hotpot0 wiki!
 
 
 # Meetings
+## Project Part 2
 [Meeting Minutes](https://github.com/CMPUT301F25hotpot0/hotpot0-match/wiki/Meetings)
