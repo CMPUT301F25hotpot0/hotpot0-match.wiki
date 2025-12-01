@@ -21,7 +21,7 @@ Welcome to the hotpot0 wiki!
 ![Object-Oriented Design - UML Diagram](https://github.com/CMPUT301F25hotpot0/hotpot0-match/blob/main/UML/UML.png)
 
 # Project Part 4
-* [Product Backlog - User Stories](https://github.com/orgs/CMPUT301F25hotpot0/projects/2)
+* [User Stories](https://github.com/orgs/CMPUT301F25hotpot0/projects/2)
 * Object-Oriented Design - UML Diagram
 ![Object-Oriented Design - UML Diagram](https://github.com/CMPUT301F25hotpot0/hotpot0-match/blob/main/UML/UML.drawio.png)
 
