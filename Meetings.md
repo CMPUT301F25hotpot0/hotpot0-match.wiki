@@ -89,4 +89,7 @@ Splitting work for project part 4
 Discussions about project part 4
 
 ## Online Meetings 30/11/2025
-Abhishekh, Akhshra, Gayathri, Hamdan, Irfan, Sejal - Completing project part 4
+Completing project part 4
+
+## Online Meetings 01/12/2025
+Final changes
