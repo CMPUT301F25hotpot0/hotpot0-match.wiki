@@ -24,5 +24,5 @@
 <img width="786" height="950" alt="7" src="https://github.com/user-attachments/assets/e42a0423-6ba9-4817-846f-c312f6b0cd1c" />
 
 # Final Storyboard Sequences
-<img width="900" height="700" alt="1" src="https://github.com/CMPUT301F25hotpot0/hotpot0-match/blob/main/UI_Mockup/Organizer_StoryBoard.png" />
+<img width="900" height="850" alt="1" src="https://github.com/CMPUT301F25hotpot0/hotpot0-match/blob/main/UI_Mockup/Organizer_StoryBoard.png" />
 <img width="786" height="950" alt="1" src="https://github.com/CMPUT301F25hotpot0/hotpot0-match/blob/main/UI_Mockup/Admin_StoryBoard.png"/>
