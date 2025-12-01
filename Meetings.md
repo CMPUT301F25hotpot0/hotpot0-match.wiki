@@ -67,4 +67,26 @@ UI - Hamdan, Akshra, Gayathri
 OOA - Abhishekh, Irfan
 User Stories Backlog - Sejal
 
-Next meeting on Friday (17/10/2025)
+## Online Meeting 17/10/2025
+Discussions about project part 2 and final changes
+
+## Lab Meeting 21/10/2025
+Splitting work for project part 3
+
+## Lab Meeting 28/10/2025
+Discussions about project part 3
+
+## Lab Meeting 04/11/2025
+Discussions about project part 3
+
+## In-person Meeting 06/11/2025
+Completing project part 3 and final changes
+
+## Lab Meeting 18/11/2025
+Splitting work for project part 4
+
+## Lab Meeting 25/11/2025
+Discussions about project part 4
+
+## Online Meetings 30/11/2025
+Abhishekh, Akhshra, Gayathri, Hamdan, Irfan, Sejal - Completing project part 4
