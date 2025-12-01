@@ -23,6 +23,9 @@ Welcome to the hotpot0 wiki!
 # Project Part 4
 * [User Stories](https://github.com/orgs/CMPUT301F25hotpot0/projects/2)
 * Object-Oriented Design - UML Diagram
+* Admin View
+https://github.com/user-attachments/assets/b6dbcc99-1b85-418f-bcc8-307835c27795
+
 ![Object-Oriented Design - UML Diagram](https://github.com/CMPUT301F25hotpot0/hotpot0-match/blob/main/UML/UML.drawio.png)
 
 # Work Distribution
