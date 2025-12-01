@@ -14,5 +14,7 @@ Project was divided into 4 parts - Models, Controllers, Views, and UI.
 # Project Part 4
 Members assigned to each part:
 * Admin - Akhshra, Gayathri, Sejal
-* Organizer and remaining user stories - Abhishekh, Hamdan, Irfan
+* Admin Login - Hamdan
+* Event sampling and other related user stories - Abhishekh, Irfan
+
 
