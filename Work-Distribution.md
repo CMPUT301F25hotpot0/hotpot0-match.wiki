@@ -12,3 +12,7 @@ Cross checking of work was done to ensure requirements met.
 Project was divided into 4 parts - Models, Controllers, Views, and UI.
 
 # Project Part 4
+Members assigned to each part:
+* Admin - Akhshra, Gayathri, Sejal
+* Organizer and remaining user stories - Abhishekh, Hamdan, Irfan
+
